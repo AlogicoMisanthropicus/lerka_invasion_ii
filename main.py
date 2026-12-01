@@ -3,6 +3,7 @@ import pygame
 import sys
 
 from time import sleep
+
 from settings import Settings
 from game_stats import GameStats
 from scoreboard import Scoreboard
@@ -26,7 +27,7 @@ class LerkaInvasion:
         self.screen = pygame.display.set_mode((0, 0), pygame.FULLSCREEN)
         self.screen_width = self.screen.get_rect().width
         self.screen_height = self.screen.get_rect().height
-        pygame.display.set_caption("LERKA Invasion")
+        pygame.display.set_caption("LERKA Invasion II")
 
         self.stats = GameStats(self)
         self.sb = Scoreboard(self)
@@ -175,7 +176,7 @@ class LerkaInvasion:
         """Create new bullet and add it to the bullets group."""
         if len(self.bullets) < self.settings.bullets_allowed and (
                 self.stats.game_active):
-            new_bullet = Bullet(self)
+            new_bullet: pygame.sprite.AbstractGroup = Bullet(self)
             self.bullets.add(new_bullet)
 
     def _update_bullets(self):
@@ -200,7 +201,7 @@ class LerkaInvasion:
         """Create a new rocket A and add it to the rockets A group."""
         if len(self.rockets_a) < self.settings.rockets_allowed and (
                 self.stats.game_active):
-            new_rocket_a = RocketA(self)
+            new_rocket_a: pygame.sprite.AbstractGroup = RocketA(self)
             self.rockets_a.add(new_rocket_a)
 
     def _update_rockets_a(self):
@@ -224,7 +225,7 @@ class LerkaInvasion:
         """Create a new rocket B and add it to the rockets B group."""
         if len(self.rockets_b) < self.settings.rockets_allowed and (
                 self.stats.game_active):
-            new_rocket_b = RocketB(self)
+            new_rocket_b: pygame.sprite.AbstractGroup = RocketB(self)
             self.rockets_b.add(new_rocket_b)
 
     def _update_rockets_b(self):
@@ -310,7 +311,7 @@ class LerkaInvasion:
 
     def _create_lerka(self, lerka_number, row_number):
         """Create a Lerka and place it in the row."""
-        lerka = Lerka(self)
+        lerka: Lerka | pygame.sprite.AbstractGroup = Lerka(self)
         lerka_height, lerka_width = lerka.rect.size
         # lerka.y = (lerka_height + 2 * lerka_height * lerka_number)
         # lerka.y = (2 * lerka_height * lerka_number + random_number)
@@ -330,8 +331,8 @@ class LerkaInvasion:
 
     def _change_fleet_direction(self):
         """Change the fleet's direction."""
-        # for lerka in self.lerkas.sprites():
-        #    lerka.rect.y -= self.settings.lerka_speed_y
+        for lerka in self.lerkas.sprites():
+            lerka.rect.y += self.settings.lerka_speed_y
         # ^NIE WIEM, PO CO KIEDYŚ DAŁEM TE DWIE LINIE
         self.settings.fleet_direction *= -1
 

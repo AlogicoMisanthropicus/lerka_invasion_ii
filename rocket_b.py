@@ -1,8 +1,8 @@
 import pygame
-from pygame.sprite import Sprite
+from pygame.sprite import AbstractGroup, Sprite
 
 
-class RocketB(Sprite):
+class RocketB(Sprite, AbstractGroup):
     """Klasa przeznaczona do zarządzania pociskiem bocznym B."""
 
     def __init__(self, li_game):

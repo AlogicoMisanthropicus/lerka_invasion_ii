@@ -1,15 +1,12 @@
 import pygame
-from pygame.sprite import Sprite
+from pygame.sprite import Group, Sprite
 
 
-class Bullet(Sprite):
-    """
-    Klasa przeznaczona do zarządzania pociskami (przednimi) wystrzelonymi
-    przez statek.
-    """
+class Bullet(Sprite, Group):
+    """Class used to manage front bullets."""
 
-    def __init__(self, li_game) -> None:
-        """Utworzenie obiektu pocisku w aktualnym położeniu."""
+    def __init__(self, li_game):
+        """Creates Bullet object in current position."""
         super().__init__()
         self.screen = li_game.screen
         self.settings = li_game.settings
@@ -26,12 +23,12 @@ class Bullet(Sprite):
         self.x = float(self.rect.x)
 
     def update(self):
-        """Poruszanie pociskiem po ekranie."""
-        # Uaktualnienie położenia pocisku.
+        """Moving bullet on the screen."""
+        # Update position of a bullet.
         self.x += self.settings.bullet_speed
-        # Uaktualnienie położenia prostokąta pocisku.
-        self.rect.x = self.x
+        # Update position of a bullets rect.
+        self.rect.x = int(self.x)
 
     def draw_bullet(self):
-        """Wyświetlenie pocisku na ekranie."""
+        """Display button on the screen."""
         pygame.draw.rect(self.screen, self.color, self.rect)

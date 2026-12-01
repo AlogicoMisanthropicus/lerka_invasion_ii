@@ -4,7 +4,7 @@ import pygame.font
 class Button:
 
     def __init__(self, li_game, msg):
-        """Inicjalizacja atrybutów pocisku."""
+        """Initialize button attributes."""
         self.screen = li_game.screen
         self.screen_rect = self.screen.get_rect()
 
@@ -19,10 +19,8 @@ class Button:
         self._prep_msg(msg)
 
     def _prep_msg(self, msg):
-        """
-        Umieszczenie komunikatu w wygenerowanym obrazie i wyśrodkowanie
-        tekstu na przycisku.
-        """
+        """Placing a message within the generated image
+        and centering the text on the button."""
         self.msg_image = self.font.render(msg, True, self.text_color,
                                           self.button_color)
         self.msg_image_rect = self.msg_image.get_rect()
@@ -32,6 +30,5 @@ class Button:
         self.msg_image_rect.center = self.rect.center
 
     def draw_button(self):
-        # Wyświetlenie pustego przycisku, a następnie komunikatu na nim.
         self.screen.fill(self.button_color, self.rect)
         self.screen.blit(self.msg_image, self.msg_image_rect)

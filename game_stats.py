@@ -2,7 +2,7 @@ import json
 
 
 class GameStats:
-    """Monitorowanie danych statystycznych w grze "Lerka Invasion"."""
+    """Monitoring statistical data in the game "Lerka Invasion II"."""
 
     def __init__(self, ai_game):
         """Inicjalizacja danych statystycznych."""

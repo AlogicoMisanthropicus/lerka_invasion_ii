@@ -2,11 +2,12 @@ import pygame
 from ships_image import ShipsImage
 
 
-class Ship:
-    """Klasa przeznaczona do zarządzania statkiem kosmicznym."""
+class Ship(pygame.sprite.Sprite):
+    """A class designed for managing a spaceship."""
 
     def __init__(self, li_game):
-        """Inicjalizacja statku kosmicznego i jego położenie początkowe."""
+        """Initialization of the spaceship and its initial position."""
+        super().__init__()
 
         self.screen = li_game.screen
         self.settings = li_game.settings
@@ -32,11 +33,8 @@ class Ship:
         self.moving_right = False
 
     def update(self):
-        """
-        Uaktualnienie położenia statku na podstawie opcji wskazującej
-        na jego ruch.
-        """
-        # Uaktualnienie wartości współrzędnej Y statku, a nie jego prostokąta.
+        """Update of the spaceship position."""
+        # Updating the y-coordinate value of the ship
         if self.moving_up and self.rect.top > self.ship_image.rect.height + 10:
             self.y -= self.settings.ship_speed
         if self.moving_down and self.rect.bottom < self.screen_rect.bottom:
@@ -46,18 +44,17 @@ class Ship:
         if self.moving_right and self.rect.right < self.screen_rect.width:
             self.x += self.settings.ship_speed
 
-        # Uaktualnienie obiektu rect na podstawie wartości self.y.
+        # Updating the y-coordinate value of the ship's rect
         self.rect.y = self.y
         self.rect.x = self.x
 
     def blitme(self):
-        """Wyświetla statek kosmiczny w jego aktualnym położeniu."""
+        """Displays the spaceship at its current position."""
         self.screen.blit(self.image, self.rect)
 
     def center_ship(self):
-        """
-        Umieszczenie statku na środku przy lewej środkowej krawędzi ekranu.
-        """
+        """Positioning the ship in the middle,
+        near the left-center edge of the screen."""
         self.rect.midleft = self.screen_rect.midleft
         self.y = float(self.rect.y)
         self.x = float(self.rect.x)

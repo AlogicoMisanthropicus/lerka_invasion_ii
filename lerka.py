@@ -21,6 +21,7 @@ class Lerka(Sprite):
 
         self.rect.topright = self.screen_rect.topright
         self.y = self.rect.y
+        self.x = self.rect.x
 
     def check_edges(self):
         """Returns True if Lerka touches edge of the screen.
