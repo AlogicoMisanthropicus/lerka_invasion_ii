@@ -3,10 +3,10 @@ from pygame.sprite import AbstractGroup, Sprite
 
 
 class RocketA(Sprite, AbstractGroup):
-    """Klasa przeznaczona do zarządzania pociskiem bocznym A."""
+    """A class for managing side-rocket A."""
 
     def __init__(self, li_game):
-        """Utworzenie obiektu pocisku A w aktualnym położeniu."""
+        """Creation of rocket A at the current position."""
         super().__init__()
         self.screen = li_game.screen
         self.settings = li_game.settings
@@ -19,7 +19,7 @@ class RocketA(Sprite, AbstractGroup):
         self.y = float(self.rect.y)
 
     def update(self):
-        """Poruszanie pociskiem A po ekranie."""
+        """Moving rocket A across the screen."""
         self.y -= self.settings.rockets_speed
         self.rect.y = self.y
 

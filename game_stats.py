@@ -5,7 +5,7 @@ class GameStats:
     """Monitoring statistical data in the game "Lerka Invasion II"."""
 
     def __init__(self, ai_game):
-        """Inicjalizacja danych statystycznych."""
+        """Initialize statistical data."""
         self.settings = ai_game.settings
         self.reset_stats()
         self.game_active = False
@@ -13,7 +13,7 @@ class GameStats:
         self.high_score = self.get_old_high_score()
 
     def get_old_high_score(self):
-        """Pobiera najlepszy wynik z pliku - jeżeli istnieje."""
+        """If exists, retrieve the highscore from the JSON file."""
         try:
             with open('high_score.json') as f:
                 return json.load(f)
@@ -21,10 +21,7 @@ class GameStats:
             return 0
 
     def reset_stats(self):
-        """
-        Inicjalizacja danych statystycznych, które mogą zmieniać
-        się w trakcie gry.
-        """
+        """Set stats to default."""
         self.ships_left = self.settings.ship_limit
         self.lerka_hit = 0
         self.score = 0

@@ -5,7 +5,13 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="ecde6419-79b0-4684-a0bb-5302dc91d57a" name="Changes" comment="Proper (and working as expected) help module for showing help window + small refactorings.">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/game_stats.py" beforeDir="false" afterPath="$PROJECT_DIR$/game_stats.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lerka.py" beforeDir="false" afterPath="$PROJECT_DIR$/lerka.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/rocket_a.py" beforeDir="false" afterPath="$PROJECT_DIR$/rocket_a.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/rocket_b.py" beforeDir="false" afterPath="$PROJECT_DIR$/rocket_b.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/scoreboard.py" beforeDir="false" afterPath="$PROJECT_DIR$/scoreboard.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/settings.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -61,46 +67,46 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ASKED_ADD_EXTERNAL_FILES": "true",
-    "Python.bullet.executor": "Run",
-    "Python.button.executor": "Run",
-    "Python.help.executor": "Run",
-    "Python.help11.executor": "Run",
-    "Python.help12.executor": "Run",
-    "Python.help13.executor": "Run",
-    "Python.help14.executor": "Run",
-    "Python.help2.executor": "Run",
-    "Python.help3.executor": "Run",
-    "Python.help4.executor": "Run",
-    "Python.help5.executor": "Run",
-    "Python.help6.executor": "Run",
-    "Python.help7.executor": "Run",
-    "Python.help9.executor": "Run",
-    "Python.main.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "main",
-    "ignore.virus.scanning.warn.message": "true",
-    "last_opened_file_path": "C:/Users/lerue/AppData/Local/Programs/Python/Python313/python.exe",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
-    "settings.editor.selected.configurable": "inlay.hints"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_ADD_EXTERNAL_FILES&quot;: &quot;true&quot;,
+    &quot;Python.bullet.executor&quot;: &quot;Run&quot;,
+    &quot;Python.button.executor&quot;: &quot;Run&quot;,
+    &quot;Python.help.executor&quot;: &quot;Run&quot;,
+    &quot;Python.help11.executor&quot;: &quot;Run&quot;,
+    &quot;Python.help12.executor&quot;: &quot;Run&quot;,
+    &quot;Python.help13.executor&quot;: &quot;Run&quot;,
+    &quot;Python.help14.executor&quot;: &quot;Run&quot;,
+    &quot;Python.help2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.help3.executor&quot;: &quot;Run&quot;,
+    &quot;Python.help4.executor&quot;: &quot;Run&quot;,
+    &quot;Python.help5.executor&quot;: &quot;Run&quot;,
+    &quot;Python.help6.executor&quot;: &quot;Run&quot;,
+    &quot;Python.help7.executor&quot;: &quot;Run&quot;,
+    &quot;Python.help9.executor&quot;: &quot;Run&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/lerue/AppData/Local/Programs/Python/Python313/python.exe&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;inlay.hints&quot;
   },
-  "keyToStringList": {
-    "com.intellij.ide.scratch.ScratchImplUtil$2/New Scratch File": [
-      "Python"
+  &quot;keyToStringList&quot;: {
+    &quot;com.intellij.ide.scratch.ScratchImplUtil$2/New Scratch File&quot;: [
+      &quot;Python&quot;
     ]
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\lerue\Desktop\python\lerka_invasion_ii" />
@@ -147,7 +153,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796161914782</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="Proper (and working as expected) help module for showing help window + small refactorings.">
+      <option name="closed" value="true" />
+      <created>1796162036844</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1796162036844</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">

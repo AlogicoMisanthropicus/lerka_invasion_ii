@@ -30,7 +30,7 @@ class Settings:
         self.initialize_dynamic_settings()
 
     def initialize_dynamic_settings(self):
-        """Inicjalizacja ustawień, które ulegają zmianie w trakcie gry."""
+        """Initialization of settings that change during the game."""
         if self.difficulty_level == 'easy':
             self.ship_limit = 4
             self.bullets_allowed = 5
@@ -63,7 +63,7 @@ class Settings:
             self.lerka_points = 80
 
     def increase_speed(self):
-        """Zmiana ustawień dotyczących szybkości."""
+        """Changing speed-related settings."""
         self.ship_speed *= self.speedup_scale
         self.bullet_speed *= self.speedup_scale
         self.lerka_speed_x += self.speedup_scale_lerka

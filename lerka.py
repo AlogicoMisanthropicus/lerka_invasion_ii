@@ -5,10 +5,10 @@ from ships_image import ShipsImage
 
 
 class Lerka(Sprite):
-    """Klasa przedstawiająca jednego Lerkę we flocie."""
+    """A class representing a single Lerka in the fleet."""
 
     def __init__(self, li_game):
-        """Inicjalizacja Lerki i zdefiniowanie jego położenia."""
+        """Initialize Lerka and determination of its position."""
         super().__init__()
         self.screen = li_game.screen
         self.settings = li_game.settings
@@ -24,16 +24,14 @@ class Lerka(Sprite):
         self.x = self.rect.x
 
     def check_edges(self):
-        """Returns True if Lerka touches edge of the screen.
-        Zwraca wartość True, jeśli Lerka znajduje się przy krawędzi ekranu.
-        """
+        """Returns True if Lerka touches edge of the screen."""
         screen_rect = self.screen.get_rect()
         if self.rect.bottom >= screen_rect.height or (self.rect.top <=
                                             self.ship_image.rect.bottom + 10):
             return True
 
     def update(self):
-        """Przesunięcie Lerki w stronę statku zygzakiem."""
+        """Lerka moves toward the ship in a zigzag pattern."""
         self.y += self.settings.lerka_speed_y * self.settings.fleet_direction
         self.rect.y = self.y
         self.x -= self.settings.lerka_speed_x
