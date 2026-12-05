@@ -4,14 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="ecde6419-79b0-4684-a0bb-5302dc91d57a" name="Changes" comment="Proper (and working as expected) help module for showing help window + small refactorings.">
+    <list default="true" id="ecde6419-79b0-4684-a0bb-5302dc91d57a" name="Changes" comment="Small refactorings.">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/game_stats.py" beforeDir="false" afterPath="$PROJECT_DIR$/game_stats.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lerka.py" beforeDir="false" afterPath="$PROJECT_DIR$/lerka.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/rocket_a.py" beforeDir="false" afterPath="$PROJECT_DIR$/rocket_a.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/rocket_b.py" beforeDir="false" afterPath="$PROJECT_DIR$/rocket_b.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/high_score.json" beforeDir="false" afterPath="$PROJECT_DIR$/high_score.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/scoreboard.py" beforeDir="false" afterPath="$PROJECT_DIR$/scoreboard.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/settings.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -161,7 +157,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796162036844</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="Small refactorings.">
+      <option name="closed" value="true" />
+      <created>1796250489174</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1796250489174</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -180,9 +184,9 @@
   </component>
   <component name="VcsManagerConfiguration">
     <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
-    <MESSAGE value="Small refactorings." />
     <MESSAGE value="Another small refactorings." />
     <MESSAGE value="Proper (and working as expected) help module for showing help window + small refactorings." />
-    <option name="LAST_COMMIT_MESSAGE" value="Proper (and working as expected) help module for showing help window + small refactorings." />
+    <MESSAGE value="Small refactorings." />
+    <option name="LAST_COMMIT_MESSAGE" value="Small refactorings." />
   </component>
 </project>
